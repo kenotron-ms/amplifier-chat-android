@@ -1,10 +1,10 @@
 {
   "expo": {
     "name": "Amplifier Chat",
-    "slug": "amplifier-chat-min",
+    "slug": "amplifier-chat",
     "version": "1.0.0",
     "android": {
-      "package": "com.anonymous.amplifierchatmin"
+      "package": "com.amplifier.chat"
     }
   }
 }
